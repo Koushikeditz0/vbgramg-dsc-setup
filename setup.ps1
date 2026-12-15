@@ -1,5 +1,5 @@
 # ============================================================================
-# VBGRAMG DSC Setup - Vision Technologies and Robotics
+# VBGRAMG DSC Setup - KoushikTech (koushiktech.co.in)
 # Installs Firefox 43.0.1 (32-bit) + Oracle JRE 8 (32-bit)
 # Configures Java security and permanently disables Firefox auto-update
 # ============================================================================
@@ -32,7 +32,7 @@ public static extern bool SetConsoleMode(IntPtr hHandle, uint dwMode);
 
 # --- Set console to UTF-8 for Unicode characters (spinners, checkmarks) ---
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
-$Host.UI.RawUI.WindowTitle = "VBGRAMG DSC Setup - Vision Technologies and Robotics"
+$Host.UI.RawUI.WindowTitle = "VBGRAMG DSC Setup - KoushikTech (koushiktech.co.in)"
 
 # --- ANSI Color Codes ---
 $ESC        = [char]27
@@ -88,12 +88,7 @@ function Show-Banner {
 $BOLD$CYAN
   +==================================================================+
   |                                                                    |
-  |   __   __ ___  ____  ___  ___   _  _                               |
-  |   \ \ / /|_ _|/ ___||_ _|/ _ \ | \| |                              |
-  |    \ V /  | | \___ \ | || | | ||  \| |                              |
-  |     \_/  |___||____/|___||_| |_||_|\_|                              |
-  |                                                                    |
-  |$WHITE   T E C H N O L O G I E S   &   R O B O T I C S$CYAN                |
+  |$WHITE   K O U S H I K T E C H   ( k o u s h i k t e c h . c o . i n )$CYAN |
   |                                                                    |
   +==================================================================+
   |$YELLOW  VBGRAMG / NREGA Digital Signature Setup Tool$CYAN                   |
@@ -144,7 +139,7 @@ function Download-WithProgress {
     $progressBarWidth = 40
     try {
         $webRequest = [System.Net.HttpWebRequest]::Create($Url)
-        $webRequest.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win32; x32) VisionTech-Setup/1.0"
+        $webRequest.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win32; x32) KoushikTech-Setup/1.0"
         $response = $webRequest.GetResponse()
         $totalBytes = $response.ContentLength
         $responseStream = $response.GetResponseStream()
@@ -281,8 +276,8 @@ function Show-Summary {
     }
 
     Write-Host "  ${BOLD}${CYAN}+============================================================+${RESET}"
-    Write-Host "  ${BOLD}${CYAN}|${RESET}  ${DIM}Setup by Vision Technologies and Robotics${RESET}                 ${BOLD}${CYAN}|${RESET}"
-    Write-Host "  ${BOLD}${CYAN}|${RESET}  ${DIM}Contact: subho@visiontech.com.in${RESET}                          ${BOLD}${CYAN}|${RESET}"
+    Write-Host "  ${BOLD}${CYAN}|${RESET}  ${DIM}Setup by KoushikTech (koushiktech.co.in)${RESET}                 ${BOLD}${CYAN}|${RESET}"
+    Write-Host "  ${BOLD}${CYAN}|${RESET}  ${DIM}Contact: koushiktech.co.in${RESET}                          ${BOLD}${CYAN}|${RESET}"
     Write-Host "  ${BOLD}${CYAN}+============================================================+${RESET}"
     Write-Host ""
 }
@@ -346,7 +341,7 @@ try {
     $req = [System.Net.HttpWebRequest]::Create("https://ftp.mozilla.org/")
     $req.Method = "HEAD"
     $req.Timeout = 10000
-    $req.UserAgent = "VisionTech-Setup/1.0"
+    $req.UserAgent = "KoushikTech-Setup/1.0"
     $resp = $req.GetResponse()
     $resp.Close()
     $internet = $true
@@ -932,3 +927,4 @@ Write-Host ""
 Write-Host "  ${YELLOW}NOTE:${RESET} Edit ${CYAN}exception.sites${RESET} to add more portal URLs, then re-run."
 Write-Host ""
 Write-Host "  ${DIM}Press any key to exit...${RESET}"
+
